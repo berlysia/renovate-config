@@ -34,6 +34,14 @@
       "commitMessageExtra": "to {{newVersion}}"
     },
     {
+      "description": "berlysia/dotfiles delivers these two workflows with gh-infra (infra/github/claude-action.yaml) and updates their pins there. Updating them here as well makes the next gh-infra apply undo or redo the bump, so leave them to dotfiles. A repository whose own claude.yml is not delivered by gh-infra sets enabled back to true for it",
+      "matchFileNames": [
+        ".github/workflows/claude.yml",
+        ".github/workflows/auto-fix-dependencies.yml"
+      ],
+      "enabled": false
+    },
+    {
       "description": "Separate GitHub Actions updates to avoid OIDC workflow validation issues",
       "matchManagers": ["github-actions"],
       "groupName": "GitHub Actions",
