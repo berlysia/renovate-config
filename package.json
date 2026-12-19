@@ -5,11 +5,14 @@
   "author": "berlysia <berlysia@gmail.com>",
   "license": "MIT",
   "scripts": {
-    "format": "prettier --write '**/*.{json,md}'",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "lint": "oxlint --deny-warnings",
     "test": "renovate-config-validator"
   },
   "devDependencies": {
-    "prettier": "3.9.10",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "renovate": "42.99.0"
   }
 }
