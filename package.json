@@ -11,7 +11,7 @@
     "test": "renovate-config-validator"
   },
   "devDependencies": {
-    "oxfmt": "0.82.0",
+    "oxfmt": "0.83.0",
     "oxlint": "1.97.0",
     "renovate": "42.99.0"
   }
