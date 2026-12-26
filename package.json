@@ -13,6 +13,6 @@
   "devDependencies": {
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
-    "renovate": "42.99.0"
+    "renovate": "45.43.9"
   }
 }
